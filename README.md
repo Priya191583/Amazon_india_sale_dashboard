@@ -59,8 +59,8 @@ The dashboard uses the following KPIs:
 - **Net Sales:** Total Sales excluding cancelled and returned order values = ₹14.01 Cr.
 
 ## 5. Dashboard Preview
-
-
+The following image shows the Amazon India Sales Dashboard created using Microsoft Excel.
+Dashboard PDF: View Full Dashboard
 
 The dashboard includes:
 - Sales and profit KPI cards
