@@ -61,7 +61,7 @@ The dashboard uses the following KPIs:
 ## 5. Dashboard Preview
 The following image shows the Amazon India Sales Dashboard created using Microsoft Excel.
 
-Dashboard PDF: Dashboard.pdf
+[View Full Dashboard](screenshots/Dashboard.pdf)
 
 The dashboard includes:
 - Sales and profit KPI cards
